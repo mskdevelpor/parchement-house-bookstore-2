@@ -1,0 +1,16 @@
+:root{--bg:#f9f3e6;--brand:#1c2a20;--gold:#c28f2c}
+.logo{display:flex;align-items:center;gap:12px}
+.logo:before{content:"📖";font-size:1.4em}
+.logo span{margin-left:-6px}
+
+/* login */
+.auth .side{background:linear-gradient(90deg,rgba(10,16,10,.72),rgba(10,16,10,.15)),url(./login-bg.jpg) 72% center/cover}
+.auth .side h1{font-size:clamp(2.6rem,4.5vw,4.4rem);line-height:1.15;max-width:9em}
+.auth .side h1 em{color:var(--gold)}
+.auth .side p{font-family:var(--serif);border-top:2px solid var(--gold);padding-top:18px;opacity:.95}
+
+/* shop banner */
+.hero{background:linear-gradient(90deg,rgba(16,32,22,.92),rgba(16,32,22,.6)),url(./hero-bg.jpg) center/cover;padding:34px 40px}
+.hero:after{display:none}
+.hero .search input{padding:16px}
+.hero .btn.gold{padding:0 34px}
